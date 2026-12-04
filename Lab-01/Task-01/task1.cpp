@@ -1,5 +1,4 @@
-// Question: Write a C++ program that prints the addresses of three variables using reference operator
-and values in variables using dereferencing operator.
+// Question: Write a C++ program that prints the addresses of three variables using reference operator and values in variables using dereferencing operator.
 
 #include <iostream>
 using namespace std;
