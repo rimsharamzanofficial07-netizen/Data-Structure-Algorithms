@@ -33,3 +33,44 @@ int main()
     head = head->next;
     }
 }
+
+//Function to print the nodes of the linked list.
+  void printList()
+  {
+    Node* temp = head;
+    if (head == NULL)              // Check for empty list.
+    {                 
+        cout << "List empty" << endl;
+        return;
+    }
+    while (temp != NULL)           // Traverse the list.
+    {             
+        cout << temp->data << " ";
+        temp = temp->next;
+    }
+  }	
+
+//Function to Sort singly linked list in Ascending order
+void sorting()
+{
+	node *a, *b;
+	int ptr;
+	if(head==NULL){
+		cout<<"List is Empty "<<endl;
+	}
+	else
+  {
+		for(a=head; a->next!=NULL; a=a->next)
+    {
+			for(b=a->next; b!=NULL; b=b->next)
+      {
+				if (a->data > b->data)
+        {
+					ptr=a->data;
+					a->data=b->data;
+					b->data=ptr;
+				}
+			}
+		}
+	}
+}
