@@ -4,5 +4,6 @@ o	Display the Top element of stack
 o	Display Stack from bottom to top
 o	Display Stack from Top to Bottom
 
-<img width="975" height="744" alt="image" src="https://github.com/user-attachments/assets/32dbb3eb-fd0a-422f-8037-a61c4efae3c3" />
-<img width="975" height="472" alt="image" src="https://github.com/user-attachments/assets/2afc433f-84ea-4920-9030-7aa14edb5f2a" />
+<img width="975" height="744" alt="image" src="https://github.com/user-attachments/assets/9fa8271d-7968-460f-a7be-99f5a78c7d4d" />
+<img width="975" height="513" alt="image" src="https://github.com/user-attachments/assets/4fb3d3b5-7126-4c14-96e7-33ed921ffbea" />
+<img width="975" height="472" alt="image" src="https://github.com/user-attachments/assets/23572a86-8604-40c8-8632-b255a5ace085" />
