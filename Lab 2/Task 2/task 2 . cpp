@@ -1,0 +1,93 @@
+/*
+2-	Write a C++ program that uses functions to perform the following operations on a singly linked list:
+I.	Creation: Create a singly linked list.
+II.	Insertion:
+•	Inserting at the Beginning: Insert a new element at the beginning of the list.
+•	Inserting at the End: Insert a new element at the end of the list.
+•	Inserting at a Specific Location: Insert a new element at a specified position in the list.
+III.	Traversal: Traverse and display the elements in the list.
+*/
+#include <iostream>
+using namespace std;
+class Node
+{
+  public:
+    int value;
+    Node * next;
+};
+void Display(Node * head)
+{
+    while(head != NULL)
+    {
+        cout<<head->value<<" ";
+        head = head->next;
+    }
+}
+void AtBegining(Node *& head , int value)
+{
+    Node * newNode = new Node();
+    newNode -> value = value;
+    newNode -> next = head;
+    head = newNode;
+}
+void AtEnd(Node *& head , int value)
+{
+    Node * newNode = new Node();
+    newNode -> value = value;
+    newNode -> next = NULL;
+    if(head == NULL)
+    {
+        head = newNode;
+        return;
+    }
+    Node * temp = head;
+    while(temp->next != NULL)
+    {
+         temp = temp -> next;
+    }
+    temp -> next = newNode;
+}
+void AtPosition(Node *& head, int value, int Position)
+{
+    Node * newNode = new Node();
+    newNode->value = value;
+    if(Position == 1)
+    {
+        newNode -> next = head;
+        head = newNode;
+        return;
+    }
+    Node * temp = head;
+    for(int i = 0; i < Position -1 ; i++)
+    {
+        temp = temp -> next;
+    }
+    newNode -> next = temp -> next;
+    temp -> next = newNode ;
+}
+int main()
+{
+    
+    Node * one = new Node();
+    Node * two = new Node();
+    Node * three = new Node();
+    Node * head  = one;
+    one -> value = 1;
+    two -> value = 2;
+    three -> value = 3;
+    one -> next = two;
+    two -> next = three;
+    three -> next = NULL;
+    cout<<"Values Are: "<<endl;
+    Display(head);
+    cout<<"\nInserting At Begining: "<<endl;
+    AtBegining(head , 0);
+    Display(head);
+    cout<<"\nInserting At Last: "<<endl;
+    AtEnd(head , 9);
+    Display(head);
+    cout<<"\nInserting At Position: "<<endl;
+    AtPosition(head, 5, 4);
+   Display(head);
+    return 0;
+}
