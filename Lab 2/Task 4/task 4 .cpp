@@ -1,4 +1,4 @@
-//Linked list implementation in C++
+//Singly Linked list implementation in C++
   
 #include <iostream>
 using namespace std;     
