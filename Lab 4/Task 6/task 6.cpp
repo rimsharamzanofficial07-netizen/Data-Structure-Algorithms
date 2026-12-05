@@ -33,6 +33,3 @@ int main()
     cout<<endl;
     return 0;
 }
-```[cite: 24]
-
-Agar is code ka baqi hissa ya question bhi hai to bhej dein, waise hi set kar deta hoon.
