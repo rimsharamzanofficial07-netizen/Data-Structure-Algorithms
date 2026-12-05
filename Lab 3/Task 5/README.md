@@ -1,4 +1,4 @@
-<img width="975" height="1028" alt="image" src="https://github.com/user-attachments/assets/e7412963-664a-4c97-9767-aba1d6c7f13c" />1-Write the C++ program that uses functions to perform the following operations on doubly linked list. Also, Make sure to allocate dynamic memory using malloc().
+Write the C++ program that uses functions to perform the following operations on doubly linked list. Also, Make sure to allocate dynamic memory using malloc().
 i)	Insertion.
 •	Insert at the beginning of the list.
 •	Insert at the end of the list.
@@ -7,6 +7,7 @@ ii)	 Deletion.
 •	Deleting from Beginning of the list 
 •	Deleting from End of the list 
 •	Deleting a Specific Node
+<img width="975" height="1028" alt="image" src="https://github.com/user-attachments/assets/e7412963-664a-4c97-9767-aba1d6c7f13c" />
 <img width="922" height="1225" alt="image" src="https://github.com/user-attachments/assets/05c58f99-45d9-4e86-a1dc-d3aead0413f1" />
 <img width="975" height="1136" alt="image" src="https://github.com/user-attachments/assets/ff56b1b0-7a59-4af4-b39b-dbdeeb5400fc" />
 <img width="975" height="1028" alt="image" src="https://github.com/user-attachments/assets/062a861a-0d6e-4630-976b-449f9002a455" />
